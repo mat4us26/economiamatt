@@ -1,0 +1,95 @@
+site_name: Economia Matemática
+site_description: Materiais da disciplina de Economia Matemática, Mestrado em Economia Aplicada, Universidade de Cabo Verde
+copyright: Universidade de Cabo Verde, Escola de Negócios e Governação · 2026/2027
+
+nav:
+  - Início: index.md
+  - Aulas:
+      - aulas/index.md
+      - Aula 1: aulas/aula-01/index.md
+      - Aula 2: aulas/aula-02/index.md
+      - Aula 3: aulas/aula-03/index.md
+      - Aula 4: aulas/aula-04/index.md
+      - Aula 5: aulas/aula-05/index.md
+      - Aula 6: aulas/aula-06/index.md
+      - Aula 7: aulas/aula-07/index.md
+      - Aula 8: aulas/aula-08/index.md
+      - Aula 9: aulas/aula-09/index.md
+      - Aula 10: aulas/aula-10/index.md
+      - Aula 11: aulas/aula-11/index.md
+      - Aula 12: aulas/aula-12/index.md
+  - Aprender com Jogos: jogo.md
+  - Prova de treino: treino/index.md
+  - Avaliação:
+      - avaliacao.md
+      - FAQ: faq-avaliacao.md
+  - Referências: referencias.md
+
+validation:
+  nav:
+    omitted_files: info
+  links:
+    not_found: info
+    unrecognized_links: info
+    anchors: info
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: pt
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: red
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: pt
+  - macros
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+  - stylesheets/treino.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/treino.js

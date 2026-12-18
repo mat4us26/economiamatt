@@ -1,0 +1,154 @@
+/* Extra CSS – cores Uni-CV e personalização */
+
+:root {
+  --md-primary-fg-color: #ab162b;          /* Tamarillo / vermelho Uni-CV */
+  --md-primary-fg-color--light: #c73a4e;
+  --md-primary-fg-color--dark: #8a1022;
+  --md-accent-fg-color: #46a5df;           /* Picton Blue */
+  --md-accent-fg-color--transparent: rgba(70, 165, 223, 0.1);
+}
+
+/* Mais limpo no telemóvel */
+@media (max-width: 600px) {
+  .md-content {
+    padding-top: 0.5rem;
+  }
+  .home-banner {
+    display: none; /* segurança extra */
+  }
+  img[src*="logo"] {
+    width: 120px !important;
+    margin-bottom: 0.5rem;
+  }
+  .md-typeset h1 {
+    margin-top: 0.5rem;
+    font-size: 1.6rem;
+  }
+  .md-typeset .grid.cards {
+    margin: 1rem 0;
+  }
+  .md-typeset .grid.cards > ul > li {
+    margin-bottom: 0.6rem;
+  }
+  .admonition {
+    margin: 0.8rem 0;
+    padding: 0.6rem 0.8rem;
+  }
+}
+
+/* Barra de tabs mais limpa */
+.md-tabs {
+  background: var(--md-primary-fg-color);
+}
+.md-tabs__link {
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+}
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: white;
+}
+@media (max-width: 600px) {
+  .md-tabs__list {
+    font-size: 0.85rem;
+  }
+}
+
+/* Cards mais compactas – SOMENTE na homepage */
+@media (min-width: 900px) {
+  .home-cards > ul {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 0.8rem !important;
+  }
+  .home-cards > ul > li {
+    margin: 0 !important;
+    padding: 0.8rem 1rem !important;
+    min-height: auto;
+  }
+  .home-cards > ul > li p {
+    margin: 0.4rem 0 0.3rem 0;
+    font-size: 0.88rem;
+    line-height: 1.35;
+  }
+  .home-cards > ul > li strong {
+    font-size: 0.95rem;
+  }
+}
+
+/* Botão Praticar com efeito hover */
+.md-typeset a.md-button,
+.md-typeset .md-button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+.md-typeset a.md-button:hover,
+.md-typeset .md-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(171, 22, 43, 0.25);
+}
+
+/* Efeito hover estilo Google mais visível */
+.md-typeset a:not(.md-button):not(.nav-aulas a) {
+  position: relative;
+  text-decoration: none !important;
+  color: var(--md-primary-fg-color);
+  transition: color 0.15s ease;
+}
+.md-typeset a:not(.md-button):not(.nav-aulas a)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0;
+  height: 2px;
+  background: #ab162b;
+  transition: width 0.25s ease;
+  border-radius: 1px;
+}
+.md-typeset a:not(.md-button):not(.nav-aulas a):hover::after {
+  width: 100%;
+}
+.md-typeset a:not(.md-button):not(.nav-aulas a):hover {
+  color: #8a1022;
+}
+
+/* Navegação anterior/próxima – estilo botão */
+.nav-aulas {
+  display: flex;
+  justify-content: space-between;
+  margin: 2.5rem 0;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.nav-aulas a {
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  pointer-events: auto;
+  position: relative;
+  z-index: 2;
+}
+.nav-aulas .prev {
+  background: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lighter);
+}
+.nav-aulas .next {
+  background: var(--md-primary-fg-color);
+  color: white;
+  margin-left: auto;
+}
+.nav-aulas .next:hover {
+  background: var(--md-primary-fg-color--dark);
+  transform: translateY(-1px);
+}
+.nav-aulas .prev:hover {
+  background: var(--md-accent-fg-color--transparent);
+  border-color: var(--md-accent-fg-color);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EcoMat+ · Economia Matemática a jogar",
+  "short_name": "EcoMat+",
+  "description": "Jogos e treino de todas as aulas de Economia Matemática (UNICV) · Prof. Dantas Vaz",
+  "lang": "pt-PT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4f1",
+  "theme_color": "#8b1a2b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

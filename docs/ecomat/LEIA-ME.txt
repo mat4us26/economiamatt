@@ -1,0 +1,42 @@
+ECOMAT+ · ECONOMIA MATEMÁTICA A JOGAR (APLICAÇÃO PWA)
+=====================================================
+Plataforma de jogos e treino de todas as aulas: o aluno escolhe a aula, o tema
+e o modo de jogo. Substitui a antiga "Pré-requisitos+" (a Aula 1 continua lá,
+e o progresso que os alunos já tinham é aproveitado automaticamente).
+
+CONTEÚDO ATUAL
+  Aula 1  Pré-requisitos ............................ 11 temas, 188 exercícios
+  Aula 2  Modelos de equilíbrio ...................... 4 temas,  53 exercícios
+  Aula 3  Álgebra linear ............................. 3 temas,  37 exercícios
+  Aula 4  Limites, continuidade e derivada ........... 4 temas,  49 exercícios
+  Aula 5  Derivação, marginal e elasticidade ......... 4 temas,  54 exercícios
+  Aulas 6 a 12: aparecem como "em preparação"; ganham exercícios quando as
+  aulas forem escritas.
+
+MODOS DE JOGO
+  - Níveis por tema (Básico, Intermédio, Avançado; 70% desbloqueia o seguinte)
+  - Flashcards e resumo de cada tema (fórmulas, erros frequentes, dicas)
+  - Desafio rápido do tema (5 perguntas, 60 s) e corrida da aula (10 perguntas, 2 min)
+  - Desafio geral com ranking local (por aula ou todas)
+  - Concurso "Quem quer ser economista?": 12 perguntas, patamares garantidos
+    (1 000 e 16 000), ajudas 50:50, "pergunta à turma" e "dica do professor"
+  - Treino livre (escolher aula, tema, nível e número de exercícios)
+  - Caderno de erros, XP, níveis, medalhas (uma por aula dominada, concurso...)
+
+1. PUBLICAR (gratuito, 2 minutos)
+   Opção A - Netlify Drop: abra https://app.netlify.com/drop e arraste esta
+   pasta inteira para a página. Recebe um endereço https://nome.netlify.app.
+   Se já tinha publicado a "Pré-requisitos+", pode publicar esta no mesmo site
+   (o endereço mantém-se para os alunos).
+   Opção B - GitHub Pages: carregue estes ficheiros e ative "Pages".
+
+2. ENVIAR O ENDEREÇO AOS ALUNOS (WhatsApp, email, Moodle).
+
+3. INSTALAR
+   Android (Chrome): abrir o endereço > menu (⋮) > "Instalar aplicação".
+   iPhone (Safari):  abrir o endereço > Partilhar > "Adicionar ao ecrã principal".
+   Computador (Chrome/Edge): ícone de instalar na barra de endereço.
+
+O progresso de cada aluno fica guardado no próprio dispositivo.
+Para atualizar: volte a publicar a pasta e mude "v1" para "v2" na primeira
+linha de sw.js (assim os telemóveis descarregam a versão nova).
